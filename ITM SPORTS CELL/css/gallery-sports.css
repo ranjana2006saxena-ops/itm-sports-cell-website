@@ -1,0 +1,1054 @@
+
+/* ==========================================
+   ITM SPORTS CELL - GALLERY PAGE
+   CARBON BLUE + ORANGE THEME
+========================================== */
+
+/* PAGE BASE */
+.gallery-page {
+    background: #111827;
+    color: #F5F7FA;
+    font-family: 'Inter', sans-serif;
+    overflow: hidden;
+}
+
+.gallery-page * {
+    box-sizing: border-box;
+}
+
+.gallery-page h1,
+.gallery-page h2,
+.gallery-page h3 {
+    font-family: 'Oswald', sans-serif;
+}
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.gallery-hero {
+    min-height: 590px;
+    padding: 90px 9%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    isolation: isolate;
+    background:
+        linear-gradient(90deg, rgba(10,17,31,.97), rgba(17,24,39,.78), rgba(17,24,39,.35)),
+        linear-gradient(135deg, #172554, #111827 65%, #263b61);
+}
+
+.gallery-hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 390px;
+    height: 390px;
+    right: 9%;
+    top: 15%;
+    border: 2px solid rgba(37,99,235,.35);
+    border-radius: 50%;
+    animation: galleryFloat 7s ease-in-out infinite;
+}
+
+.gallery-hero::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 260px;
+    height: 260px;
+    right: 13%;
+    top: 26%;
+    border: 2px solid rgba(249,115,22,.4);
+    border-radius: 50%;
+}
+
+.gallery-hero-content {
+    max-width: 850px;
+    position: relative;
+    z-index: 2;
+}
+
+.gallery-label {
+    color: #F97316;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.gallery-hero h1 {
+    font-size: clamp(42px, 6vw, 76px);
+    line-height: 1.12;
+    margin: 22px 0;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.gallery-hero h1 span,
+.gallery-intro h2 span,
+.gallery-heading h2 span,
+.gallery-memory-content h2 span,
+.gallery-cta h2 span {
+    color: #F97316;
+}
+
+.gallery-hero-content p {
+    color: #CBD5E1;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.gallery-btn {
+    display: inline-block;
+    padding: 15px 27px;
+    background: #F97316;
+    color: #111827;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    transition: .3s ease;
+}
+
+.gallery-btn:hover {
+    background: #FFFFFF;
+    transform: translateY(-4px);
+}
+
+.gallery-hero-text {
+    position: absolute;
+    right: 8%;
+    bottom: 35px;
+    color: #CBD5E1;
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+/* ==========================================
+   INTRO SECTION
+========================================== */
+
+.gallery-intro {
+    text-align: center;
+    padding: 90px 10% 75px;
+    background: #111827;
+}
+
+.gallery-intro h2 {
+    font-size: clamp(32px, 4vw, 48px);
+    margin: 18px 0;
+}
+
+.gallery-intro p {
+    max-width: 750px;
+    margin: auto;
+    color: #CBD5E1;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* ==========================================
+   SPORTS GALLERY
+========================================== */
+
+.sports-gallery-section {
+    padding: 75px 8% 100px;
+    background: #151F31;
+}
+
+.gallery-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.gallery-heading h2 {
+    font-size: clamp(32px, 4vw, 46px);
+    margin: 12px 0 0;
+}
+
+.gallery-heading > p {
+    color: #94A3B8;
+    font-size: 13px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* GALLERY CARD */
+.gallery-card {
+    background: #1E293B;
+    border: 1px solid rgba(148,163,184,.18);
+    overflow: hidden;
+    transition: .35s ease;
+}
+
+.gallery-card:hover {
+    transform: translateY(-8px);
+    border-color: #F97316;
+    box-shadow: 0 15px 35px rgba(0,0,0,.3);
+}
+
+/* IMAGE AREA */
+.gallery-image {
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    transition: .4s ease;
+}
+
+.gallery-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(17,24,39,.35),
+        transparent
+    );
+    pointer-events: none;
+}
+
+.gallery-image span {
+    color: #FFFFFF;
+    font-family: 'Oswald', sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    padding: 12px 18px;
+    border: 1px dashed rgba(255,255,255,.6);
+    background: rgba(17,24,39,.35);
+    z-index: 1;
+    text-align: center;
+}
+
+/* INDIVIDUAL PLACEHOLDER BACKGROUNDS */
+.gallery-cricket .gallery-image {
+    background: linear-gradient(135deg, #14532D, #172554);
+}
+
+.gallery-football .gallery-image {
+    background: linear-gradient(135deg, #1D4ED8, #172554);
+}
+
+.gallery-basketball .gallery-image {
+    background: linear-gradient(135deg, #9A3412, #1E293B);
+}
+
+.gallery-badminton .gallery-image {
+    background: linear-gradient(135deg, #164E63, #172554);
+}
+
+.gallery-volleyball .gallery-image {
+    background: linear-gradient(135deg, #713F12, #1E293B);
+}
+
+.gallery-athletics .gallery-image {
+    background: linear-gradient(135deg, #7F1D1D, #172554);
+}
+
+.gallery-tabletennis .gallery-image {
+    background: linear-gradient(135deg, #4338CA, #1E293B);
+}
+
+/* CARD TITLE */
+.gallery-card-info {
+    padding: 20px 23px;
+    border-top: 3px solid #F97316;
+}
+
+.gallery-card-info span {
+    color: #F97316;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.gallery-card-info h3 {
+    color: #FFFFFF;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin: 9px 0 0;
+}
+
+/* ==========================================
+   EVENT MEMORIES
+========================================== */
+
+.gallery-memories {
+    padding: 100px 8%;
+    background:
+        radial-gradient(circle at 85% 50%, rgba(37,99,235,.15), transparent 35%),
+        #111827;
+}
+
+.gallery-memory-content {
+    max-width: 750px;
+    margin-bottom: 45px;
+}
+
+.gallery-memory-content h2 {
+    font-size: clamp(32px, 4vw, 46px);
+    margin: 17px 0;
+}
+
+.gallery-memory-content > p {
+    color: #CBD5E1;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.memory-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.memory-box {
+    min-height: 260px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    border: 1px solid rgba(148,163,184,.2);
+    background: linear-gradient(145deg, #1D4ED8, #172554);
+    transition: .3s ease;
+}
+
+.memory-two {
+    background: linear-gradient(145deg, #9A3412, #1E293B);
+}
+
+.memory-three {
+    background: linear-gradient(145deg, #334155, #172554);
+}
+
+.memory-box:hover {
+    transform: translateY(-7px);
+    border-color: #F97316;
+}
+
+.memory-box span {
+    color: #F97316;
+    font-family: 'Oswald', sans-serif;
+    font-size: 38px;
+    font-weight: 700;
+}
+
+.memory-box h3 {
+    color: #FFFFFF;
+    font-size: 28px;
+    margin: 12px 0 0;
+}
+
+/* ==========================================
+   FINAL CTA
+========================================== */
+
+.gallery-cta {
+    text-align: center;
+    padding: 100px 8%;
+    background: linear-gradient(135deg, #172554, #111827 70%);
+}
+
+.gallery-cta h2 {
+    max-width: 900px;
+    margin: 20px auto;
+    font-size: clamp(32px, 4vw, 48px);
+}
+
+.gallery-cta > p {
+    color: #CBD5E1;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 20px auto 30px;
+}
+
+/* FOOTER */
+.gallery-page + .footer {
+    background: #0B1220;
+}
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes galleryFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 1000px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .gallery-hero {
+        min-height: 530px;
+    }
+}
+
+@media (max-width: 650px) {
+    .gallery-hero {
+        min-height: 500px;
+        padding: 70px 7%;
+    }
+
+    .gallery-hero h1 {
+        font-size: 42px;
+    }
+
+    .gallery-hero-text {
+        right: 7%;
+        font-size: 9px;
+    }
+
+    .gallery-intro,
+    .sports-gallery-section,
+    .gallery-memories,
+    .gallery-cta {
+        padding: 65px 7%;
+    }
+
+    .gallery-heading {
+        display: block;
+    }
+
+    .gallery-heading > p {
+        margin-top: 15px;
+    }
+
+    .gallery-grid,
+    .memory-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-image {
+        height: 220px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .gallery-hero::before {
+        animation: none;
+    }
+
+    .gallery-card,
+    .memory-box,
+    .gallery-btn {
+        transition: none;
+    }
+}
+
+/* GALLERY IMAGE HOVER EFFECTS */
+
+/* =================================
+   FIXED & CONSISTENT NAVBAR
+================================= */
+
+.navbar {
+    width: 100%;
+    min-height: 85px;
+    background: #111827;
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+    box-sizing: border-box;
+}
+
+.navbar .nav-container {
+    width: 90%;
+    max-width: 1400px;
+    min-height: 85px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+.navbar .logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.navbar .logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+}
+
+.navbar .nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 28px;
+    margin-left: auto;
+}
+
+.navbar .nav-links a {
+    color: #F5F7FA;
+    text-decoration: none;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    padding: 10px 0;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-links a:hover,
+.navbar .nav-links a.active {
+    color: #F97316;
+}
+
+.navbar .menu-toggle {
+    display: none;
+}
+
+/* MOBILE NAVBAR */
+
+@media (max-width: 768px) {
+    .navbar .nav-container {
+        width: 92%;
+    }
+
+    .navbar .menu-toggle {
+        display: block;
+        background: transparent;
+        border: none;
+        color: #F5F7FA;
+        font-size: 28px;
+        cursor: pointer;
+        margin-left: auto;
+    }
+
+    .navbar .nav-links {
+        display: none;
+        position: absolute;
+        top: 85px;
+        left: 0;
+        width: 100%;
+        background: #111827;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding: 20px 0;
+        margin: 0;
+    }
+
+    .navbar .nav-links.active {
+        display: flex;
+    }
+}
+
+
+/* =========================================
+   GALLERY HERO - 3D FLOATING GLASS DESIGN
+========================================= */
+
+.gallery-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 75% 45%, rgba(249, 115, 22, 0.12), transparent 35%),
+        linear-gradient(135deg, #071426, #0b1c32 55%, #050d1a);
+}
+
+/* BACKGROUND LAYER */
+
+.gallery-glass-elements {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+    perspective: 1000px;
+}
+
+/* GLASS PANELS */
+
+.glass-panel {
+    position: absolute;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.12),
+        rgba(255, 255, 255, 0.015) 55%,
+        rgba(249, 115, 22, 0.08)
+    );
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    box-shadow:
+        inset 0 0 25px rgba(255, 255, 255, 0.045),
+        0 20px 60px rgba(0, 0, 0, 0.25),
+        0 0 25px rgba(249, 115, 22, 0.06);
+    transform-style: preserve-3d;
+    animation: glassFloat 9s ease-in-out infinite;
+}
+
+.glass-panel-one {
+    width: 210px;
+    height: 280px;
+    right: 13%;
+    top: 12%;
+    transform: rotateY(-25deg) rotateZ(15deg);
+}
+
+.glass-panel-two {
+    width: 145px;
+    height: 190px;
+    right: 34%;
+    top: 18%;
+    transform: rotateY(25deg) rotateZ(-18deg);
+    animation-delay: -2s;
+}
+
+.glass-panel-three {
+    width: 180px;
+    height: 230px;
+    right: 23%;
+    bottom: -8%;
+    transform: rotateY(-20deg) rotateZ(25deg);
+    animation-delay: -4s;
+}
+
+.glass-panel-four {
+    width: 105px;
+    height: 140px;
+    right: 5%;
+    bottom: 12%;
+    transform: rotateY(30deg) rotateZ(-20deg);
+    animation-delay: -3s;
+}
+
+.glass-panel-five {
+    width: 95px;
+    height: 120px;
+    left: 8%;
+    top: 16%;
+    transform: rotateY(-25deg) rotateZ(20deg);
+    animation-delay: -5s;
+}
+
+/* FLOATING GLASS CUBES */
+
+.glass-cube {
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    border: 1px solid rgba(249, 115, 22, 0.5);
+    background: rgba(249, 115, 22, 0.045);
+    box-shadow:
+        inset 0 0 20px rgba(255, 255, 255, 0.08),
+        0 0 25px rgba(249, 115, 22, 0.12);
+    transform: rotate(45deg) skew(-8deg, -8deg);
+    animation: cubeFloat 7s ease-in-out infinite;
+}
+
+.cube-one {
+    top: 16%;
+    right: 43%;
+}
+
+.cube-two {
+    bottom: 15%;
+    right: 44%;
+    width: 42px;
+    height: 42px;
+    animation-delay: -2s;
+}
+
+.cube-three {
+    top: 65%;
+    left: 13%;
+    width: 32px;
+    height: 32px;
+    animation-delay: -4s;
+}
+
+/* ORANGE AMBIENT GLOW */
+
+.gallery-glow {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(65px);
+    background: rgba(249, 115, 22, 0.2);
+}
+
+.glow-one {
+    width: 230px;
+    height: 230px;
+    right: 16%;
+    top: 18%;
+}
+
+.glow-two {
+    width: 160px;
+    height: 160px;
+    right: 42%;
+    bottom: 5%;
+    opacity: 0.6;
+}
+
+.glow-three {
+    width: 110px;
+    height: 110px;
+    left: 10%;
+    bottom: 12%;
+    opacity: 0.5;
+}
+
+/* LIGHT REFLECTION LINES */
+
+.gallery-glass-line {
+    position: absolute;
+    width: 2px;
+    height: 270px;
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        rgba(249, 115, 22, 0.65),
+        rgba(255, 255, 255, 0.35),
+        transparent
+    );
+    opacity: 0.45;
+    filter: blur(1px);
+}
+
+.line-one {
+    right: 24%;
+    top: 5%;
+    transform: rotate(35deg);
+}
+
+.line-two {
+    right: 42%;
+    bottom: -8%;
+    transform: rotate(-35deg);
+}
+
+.line-three {
+    left: 25%;
+    top: 15%;
+    height: 190px;
+    transform: rotate(55deg);
+    opacity: 0.2;
+}
+
+/* FLOATING PARTICLES */
+
+.gallery-particle {
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #ff9b45;
+    box-shadow: 0 0 12px #ff8a32, 0 0 25px rgba(249, 115, 22, 0.6);
+    animation: particleFloat 6s ease-in-out infinite;
+}
+
+.particle-one { top: 18%; left: 30%; }
+.particle-two { top: 72%; left: 38%; animation-delay: -2s; }
+.particle-three { top: 30%; right: 8%; animation-delay: -3s; }
+.particle-four { bottom: 18%; right: 30%; animation-delay: -1s; }
+.particle-five { top: 55%; left: 12%; animation-delay: -4s; }
+.particle-six { top: 12%; right: 36%; animation-delay: -2.5s; }
+
+/* HERO CONTENT ABOVE BACKGROUND */
+
+.gallery-hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.gallery-hero-text {
+    position: relative;
+    z-index: 2;
+}
+
+/* ANIMATIONS */
+
+@keyframes glassFloat {
+    0%, 100% {
+        translate: 0 0;
+    }
+    50% {
+        translate: 0 -22px;
+    }
+}
+
+@keyframes cubeFloat {
+    0%, 100% {
+        translate: 0 0;
+        rotate: 0deg;
+    }
+    50% {
+        translate: 0 -20px;
+        rotate: 18deg;
+    }
+}
+
+@keyframes particleFloat {
+    0%, 100% {
+        translate: 0 0;
+        opacity: 0.3;
+    }
+    50% {
+        translate: 12px -25px;
+        opacity: 1;
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+    .glass-panel-one {
+        width: 125px;
+        height: 180px;
+        right: 5%;
+    }
+
+    .glass-panel-two {
+        width: 90px;
+        height: 130px;
+        right: 38%;
+    }
+
+    .glass-panel-three {
+        width: 115px;
+        height: 155px;
+        right: 16%;
+    }
+
+    .glass-panel-four {
+        width: 65px;
+        height: 95px;
+    }
+
+    .glass-panel-five {
+        width: 65px;
+        height: 90px;
+    }
+
+    .glass-cube {
+        width: 35px;
+        height: 35px;
+    }
+
+    .gallery-glow {
+        filter: blur(45px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .glass-panel,
+    .glass-cube,
+    .gallery-particle {
+        animation: none;
+    }
+}
+
+/* =========================================
+   FEATURED SPORTS MOMENT
+========================================= */
+
+.featured-moment {
+    width: 100%;
+    min-height: 480px;
+    padding: 90px 10%;
+    box-sizing: border-box;
+
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 65px;
+
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 10% 50%,
+            rgba(255, 107, 0, 0.10),
+            transparent 35%
+        ),
+        #111827;
+}
+
+/* LEFT CONTENT */
+
+.featured-moment-content {
+    width: 100%;
+    min-width: 0;
+    position: relative;
+    z-index: 2;
+
+    transform: none;
+    left: auto;
+    text-align: left;
+}
+
+.featured-moment-content .gallery-label {
+    display: inline-block;
+    color: #ff6b00;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.featured-moment-content h2 {
+    color: #f8fafc;
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(32px, 4vw, 55px);
+    line-height: 1.12;
+    font-weight: 700;
+    margin: 0 0 22px;
+}
+
+.featured-moment-content h2 span {
+    color: #ff6b00;
+    display: block;
+}
+
+.featured-moment-content p {
+    color: #cbd5e1;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 470px;
+    margin: 0 0 28px;
+}
+
+.featured-category {
+    display: inline-block;
+    color: #ff8a33;
+    border: 1px solid rgba(255, 107, 0, 0.45);
+    padding: 11px 17px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    border-radius: 4px;
+}
+
+
+/* RIGHT IMAGE */
+
+.featured-moment-image {
+    width: 100%;
+    min-width: 0;
+    height: 350px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255, 107, 0, 0.25),
+            rgba(30, 41, 59, 0.95)
+        );
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.35),
+        0 0 30px rgba(255, 107, 0, 0.08);
+}
+
+.featured-sports-photo {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.6s ease;
+}
+
+.featured-moment-image:hover .featured-sports-photo {
+    transform: scale(1.06);
+}
+
+.featured-image-caption {
+    position: absolute;
+    inset: auto 0 0 0;
+    z-index: 2;
+    padding: 55px 28px 25px;
+
+    background: linear-gradient(
+        transparent,
+        rgba(5, 10, 20, 0.95)
+    );
+}
+
+.featured-image-caption span {
+    color: #ff8a33;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.featured-image-caption h3 {
+    color: #ffffff;
+    font-family: 'Oswald', sans-serif;
+    font-size: 22px;
+    margin: 9px 0 0;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .featured-moment {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 70px 7%;
+    }
+
+    .featured-moment-image {
+        height: 320px;
+    }
+}
+
+@media (max-width: 550px) {
+    .featured-moment {
+        padding: 55px 6%;
+    }
+
+    .featured-moment-content h2 {
+        font-size: 35px;
+    }
+
+    .featured-moment-image {
+        height: 250px;
+    }
+
+    .featured-image-caption h3 {
+        font-size: 18px;
+    }
+}

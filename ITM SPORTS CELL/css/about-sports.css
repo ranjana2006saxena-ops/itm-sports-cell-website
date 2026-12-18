@@ -1,0 +1,653 @@
+
+/* =========================================
+   ITM SPORTS CELL - ABOUT PAGE
+   CARBON BLUE THEME
+========================================= */
+
+
+
+/* ABOUT HERO */
+
+.about-hero {
+    min-height: 490px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 78% 45%, rgba(37, 99, 235, 0.22), transparent 32%),
+        radial-gradient(circle at 90% 80%, rgba(249, 115, 22, 0.09), transparent 28%),
+        linear-gradient(120deg, #111827, #1E293B);
+}
+
+/* STADIUM / COURT GEOMETRY */
+
+.about-hero::before {
+    content: "";
+    position: absolute;
+    width: 380px;
+    height: 380px;
+    right: 12%;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 35px rgba(148, 163, 184, 0.035),
+        0 0 0 70px rgba(148, 163, 184, 0.025),
+        0 0 0 110px rgba(148, 163, 184, 0.015);
+}
+
+/* DIAGONAL SPORTS MOTION LINES */
+
+.about-hero::after {
+    content: "";
+    position: absolute;
+    width: 55%;
+    height: 150%;
+    right: -12%;
+    top: -25%;
+
+    background: repeating-linear-gradient(
+        115deg,
+        transparent 0px,
+        transparent 48px,
+        rgba(255, 255, 255, 0.035) 49px,
+        transparent 51px
+    );
+
+    transform: rotate(-8deg);
+    pointer-events: none;
+}
+
+/* HERO OVERLAY */
+
+.about-hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(17, 24, 39, 0.94),
+            rgba(17, 24, 39, 0.55),
+            transparent
+        );
+
+    z-index: 1;
+}
+
+/* ORANGE MOTION ACCENT */
+
+.about-hero-mark {
+    position: absolute;
+    right: 7%;
+    bottom: 15px;
+    font-family: var(--heading-font);
+    font-size: clamp(100px, 18vw, 220px);
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.035);
+    z-index: 1;
+}
+
+/* HERO CONTENT */
+
+.about-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+}
+
+.about-hero h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(60px, 8vw, 95px);
+    line-height: 1.02;
+    margin-bottom: 20px;
+}
+
+.about-hero h1 span {
+    color: var(--blue);
+}
+
+.about-hero-content > p:not(.section-tag) {
+    max-width: 480px;
+    color: var(--steel);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.about-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 35px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: var(--steel);
+}
+
+.about-breadcrumb a {
+    color: var(--orange);
+}
+
+
+
+/* OUR STORY */
+
+.about-story {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
+}
+
+.story-visual {
+    min-height: 480px;
+    padding: 25px;
+    position: relative;
+    background:
+        radial-gradient(circle at 70% 30%, rgba(37, 99, 235, 0.3), transparent 45%),
+        linear-gradient(145deg, #1E293B, #111827);
+    border: 1px solid var(--border);
+}
+
+.story-frame {
+    min-height: 430px;
+    height: 100%;
+    padding: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+
+.story-frame::after {
+    content: "";
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    right: -80px;
+    bottom: -80px;
+    border: 35px solid rgba(249, 115, 22, 0.15);
+    border-radius: 50%;
+}
+
+.story-top,
+.story-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--steel);
+    font-weight: 700;
+}
+
+.story-main-text {
+    position: relative;
+    z-index: 2;
+    font-family: var(--heading-font);
+    font-size: clamp(65px, 8vw, 100px);
+    font-weight: 700;
+    line-height: 0.92;
+}
+
+.story-main-text span {
+    color: var(--blue);
+}
+
+.story-side-label {
+    position: absolute;
+    right: -38px;
+    top: 50%;
+    transform: rotate(90deg) translateX(50%);
+    transform-origin: right;
+    color: var(--orange);
+    font-size: 9px;
+    letter-spacing: 3px;
+    font-weight: 800;
+}
+
+.story-content h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.story-content h2 span {
+    color: var(--blue);
+}
+
+.story-content > p:not(.section-tag) {
+    color: var(--steel);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+.story-highlight {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.highlight-line {
+    width: 40px;
+    height: 3px;
+    background: var(--orange);
+    flex-shrink: 0;
+}
+
+.story-highlight h3 {
+    font-family: var(--heading-font);
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+
+
+/* VISION AND MISSION */
+
+.vision-mission-section {
+    padding: 100px 8%;
+    background: #0D1524;
+}
+
+.vm-heading {
+    text-align: center;
+    max-width: 620px;
+    margin: 0 auto 50px;
+}
+
+.vm-heading h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(40px, 5vw, 60px);
+}
+
+.vm-heading h2 span {
+    color: var(--blue);
+}
+
+.vm-heading > p:last-child {
+    color: var(--steel);
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+.vm-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.vm-card {
+    min-height: 300px;
+    position: relative;
+    padding: 35px;
+    background: #1E293B;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    transition: 0.35s ease;
+}
+
+.vm-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--blue);
+}
+
+.vm-card-featured {
+    background:
+        linear-gradient(135deg, rgba(37, 99, 235, 0.2), transparent),
+        #1E293B;
+}
+
+.vm-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 35px;
+}
+
+.vm-number {
+    font-family: var(--heading-font);
+    font-size: 24px;
+    color: var(--orange);
+}
+
+.vm-icon {
+    font-size: 40px;
+    color: var(--blue);
+}
+
+.vm-card h3 {
+    font-family: var(--heading-font);
+    font-size: 30px;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.vm-card > p {
+    color: var(--steel);
+    font-size: 13px;
+    line-height: 1.9;
+    max-width: 440px;
+}
+
+.vm-card-line {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 4px;
+    width: 0;
+    background: var(--orange);
+    transition: width 0.4s ease;
+}
+
+.vm-card:hover .vm-card-line {
+    width: 100%;
+}
+
+
+/* CORE VALUES */
+
+.values-section {
+    background: var(--charcoal);
+}
+
+.values-heading {
+    max-width: 650px;
+    margin-bottom: 50px;
+}
+
+.values-heading h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(45px, 6vw, 70px);
+    line-height: 1.05;
+}
+
+.values-heading h2 span {
+    color: var(--blue);
+}
+
+.values-heading > p:last-child {
+    color: var(--steel);
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 18px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.value-card {
+    min-height: 340px;
+    position: relative;
+    padding: 30px;
+    overflow: hidden;
+    background: #1E293B;
+    border: 1px solid var(--border);
+    transition: 0.35s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--blue);
+}
+
+.value-number {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    font-family: var(--heading-font);
+    font-size: 20px;
+    color: var(--steel);
+}
+
+.value-symbol {
+    font-family: var(--heading-font);
+    font-size: 75px;
+    font-weight: 700;
+    line-height: 1;
+    color: rgba(37, 99, 235, 0.4);
+    margin-bottom: 35px;
+    transition: 0.35s ease;
+}
+
+.value-card:hover .value-symbol {
+    color: var(--orange);
+    transform: scale(1.05);
+}
+
+.value-card h3 {
+    font-family: var(--heading-font);
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.value-card p {
+    color: var(--steel);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.value-bottom {
+    display: block;
+    margin-top: 25px;
+    color: var(--orange);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+
+/* SPORTS PHILOSOPHY */
+
+.sports-philosophy {
+    min-height: 470px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 85px 10%;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 80% 50%, rgba(37, 99, 235, 0.23), transparent 38%),
+        #1E293B;
+}
+
+.philosophy-content {
+    position: relative;
+    z-index: 2;
+}
+
+.philosophy-content h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(48px, 7vw, 85px);
+    line-height: 1;
+}
+
+.philosophy-content h2 span {
+    color: var(--orange);
+}
+
+.philosophy-content > p:last-child {
+    color: var(--steel);
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 25px;
+    max-width: 450px;
+}
+
+.philosophy-decoration {
+    position: absolute;
+    right: 5%;
+    bottom: -35px;
+    font-family: var(--heading-font);
+    font-size: clamp(140px, 25vw, 300px);
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.035);
+    transform: rotate(-10deg);
+}
+
+
+/* ABOUT CTA */
+
+.about-cta {
+    text-align: center;
+    padding: 100px 20px;
+    background:
+        radial-gradient(ellipse at center, rgba(37, 99, 235, 0.2), transparent 65%),
+        var(--charcoal);
+}
+
+.about-cta h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(55px, 8vw, 85px);
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.about-cta h2 span {
+    color: var(--blue);
+}
+
+.about-cta > p:not(.section-tag) {
+    color: var(--steel);
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+
+/* ABOUT PAGE RESPONSIVENESS */
+
+@media (max-width: 900px) {
+
+    .about-story {
+        gap: 40px;
+    }
+
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .about-hero {
+        min-height: 440px;
+        padding: 75px 7%;
+    }
+
+    .about-hero h1 {
+        font-size: 62px;
+    }
+
+    .about-hero::before {
+        width: 260px;
+        height: 260px;
+        right: -100px;
+    }
+
+    .about-hero-mark {
+        right: 3%;
+        font-size: 100px;
+    }
+
+    .about-story {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .story-visual {
+        min-height: 390px;
+    }
+
+    .story-frame {
+        min-height: 340px;
+    }
+
+    .story-main-text {
+        font-size: 75px;
+    }
+
+    .vision-mission-section {
+        padding: 75px 7%;
+    }
+
+    .vm-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .sports-philosophy {
+        padding: 75px 7%;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .about-hero h1 {
+        font-size: 48px;
+    }
+
+    .about-story {
+        padding-top: 65px;
+        padding-bottom: 65px;
+    }
+
+    .story-visual {
+        min-height: 330px;
+        padding: 15px;
+    }
+
+    .story-frame {
+        min-height: 295px;
+        padding: 18px;
+    }
+
+    .story-main-text {
+        font-size: 58px;
+    }
+
+    .story-content h2 {
+        font-size: 39px;
+    }
+
+    .vm-card {
+        padding: 25px;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .value-card {
+        min-height: 300px;
+    }
+
+    .philosophy-content h2 {
+        font-size: 49px;
+    }
+
+    .about-cta h2 {
+        font-size: 55px;
+    }
+
+}

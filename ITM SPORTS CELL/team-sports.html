@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Team | ITM SPORTS CELL</title>
+
+    <link rel="stylesheet" href="css/sports cell2.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/team-sports.css">
+    <link rel="stylesheet" href="css/logo-style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="team-page">
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="nav-container">
+
+        <a href="index-sports.html" class="logo">
+            <img src="images/logo.png" alt="ITM Sports Cell Logo">
+            <span>ITM SPORTS CELL</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index-sports.html">Home</a>
+            <a href="about-sports.html">About</a>
+            <a href="sports-sports.html">Sports</a>
+            <a href="events-sports.html">Events</a>
+            <a href="gallery-sports.html">Gallery</a>
+            <a href="team-sports.html" class="active">Team</a>
+            <a href="contact-sports.html">Contact</a>
+        </nav>
+
+    </div>
+</header>
+
+
+<!-- TEAM HERO -->
+<section class="team-hero">
+
+    <div class="team-hero-elements" aria-hidden="true">
+        <span class="team-ball ball-one">🏀</span>
+        <span class="team-ball ball-two">🏆</span>
+        <span class="team-ball ball-three">⚽</span>
+        <div class="team-circle circle-one"></div>
+        <div class="team-circle circle-two"></div>
+    </div>
+
+    <div class="team-hero-content">
+        <span class="team-eyebrow">THE PEOPLE BEHIND THE GAME</span>
+
+        <h1>MEET OUR <span>TEAM.</span></h1>
+
+        <p>
+            Strong guidance. Sporting spirit.
+            A vision that brings every player together.
+        </p>
+
+        <a href="#coordinator" class="team-hero-btn">
+            MEET THE COORDINATOR ↓
+        </a>
+    </div>
+
+    <div class="team-hero-bottom">
+        ONE TEAM. MANY SPORTS. ONE SPIRIT.
+    </div>
+
+</section>
+
+
+<!-- COORDINATOR SECTION -->
+<section class="coordinator-section" id="coordinator">
+
+    <div class="coordinator-heading">
+        <span>LEADERSHIP & GUIDANCE</span>
+
+        <h2>OUR <span>COORDINATOR</span></h2>
+
+        <p>
+            Every successful team needs the right guidance.
+            Meet the person who supports and guides our sporting journey.
+        </p>
+    </div>
+
+    <div class="coordinator-card">
+
+        <div class="coordinator-image-area">
+
+            <div class="coordinator-image-frame">
+                <img src="images/coordinator.jpg"
+                     alt="ITM Sports Cell Coordinator">
+
+                <div class="image-overlay">
+                    <span>ITM SPORTS CELL</span>
+                </div>
+            </div>
+
+            <div class="coordinator-number">01</div>
+
+        </div>
+
+        <div class="coordinator-info">
+
+            <span class="coordinator-label">
+                <span class="label-dot"></span>
+                FACULTY LEADERSHIP
+            </span>
+
+            <h3>COORDINATOR NAME</h3>
+
+            <h4>Faculty Coordinator</h4>
+
+            <div class="coordinator-line"></div>
+
+            <p>
+                Guiding our sports community with dedication,
+                encouragement and a passion for excellence.
+                Supporting students in building teamwork,
+                discipline and a winning spirit.
+            </p>
+
+            <div class="coordinator-tag">
+                <span>🏆</span>
+                <span>GUIDANCE • TEAMWORK • EXCELLENCE</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CLOSING SECTION -->
+<section class="team-closing">
+
+    <div class="closing-decoration">✦</div>
+
+    <p>BEHIND EVERY GREAT TEAM</p>
+
+    <h2>THERE IS A <span>STRONG GUIDING FORCE.</span></h2>
+
+    <a href="contact-sports.html">CONNECT WITH US →</a>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© 2026 ITM SPORTS CELL | ITM GOI, GWALIOR</p>
+    <p>BUILT TO COMPETE. BORN TO LEAD.</p>
+</footer>
+
+
+<!-- MOBILE NAVIGATION -->
+<script>
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function () {
+
+    navLinks.classList.toggle("active");
+
+    const isExpanded = navLinks.classList.contains("active");
+
+    menuToggle.setAttribute("aria-expanded", isExpanded);
+
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        navLinks.classList.remove("active");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+    });
+
+});
+</script>
+
+</body>
+</html>

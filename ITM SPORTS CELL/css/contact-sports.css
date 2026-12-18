@@ -1,0 +1,1100 @@
+
+/* ==========================================
+   ITM SPORTS CELL — INTERACTIVE CONTACT PAGE
+   Theme: Midnight Blue | White | Orange
+========================================== */
+
+.contact-page {
+    background: #111827;
+    color: #F5F7FA;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+}
+
+.contact-page * {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --contact-dark: #111827;
+    --contact-blue: #2563EB;
+    --contact-orange: #F97316;
+    --contact-white: #F5F7FA;
+    --contact-muted: #94A3B8;
+}
+
+/* ==========================================
+   NAVBAR
+========================================== */
+
+.contact-page .navbar {
+    width: 100%;
+    min-height: 100px;
+    padding: 10px 6%;
+    background: rgba(17, 24, 39, 0.97);
+    border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(15px);
+}
+
+.contact-page .nav-container {
+    width: 100%;
+    max-width: 1400px;
+    min-height: 80px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.contact-page .navbar .logo {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    flex-shrink: 0;
+}
+
+.contact-page .navbar .logo img {
+    width: 75px;
+    height: 75px;
+    min-width: 75px;
+    object-fit: contain;
+    border-radius: 50%;
+    border: 3px solid var(--contact-orange);
+    background: white;
+    padding: 4px;
+    box-shadow: 0 0 18px rgba(249, 115, 22, 0.3);
+}
+
+.contact-page .navbar .logo span {
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    font-size: 21px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+.contact-page .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.contact-page .nav-links a {
+    color: #CBD5E1;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: 0.3s ease;
+}
+
+.contact-page .nav-links a:hover,
+.contact-page .nav-links a.active {
+    color: var(--contact-orange);
+}
+
+.contact-page .menu-toggle {
+    display: none;
+    color: white;
+    background: transparent;
+    border: none;
+    font-size: 29px;
+    cursor: pointer;
+}
+
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.contact-hero {
+    min-height: 680px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 100px 10%;
+    overflow: hidden;
+    isolation: isolate;
+    background:
+        radial-gradient(circle at 85% 40%, rgba(37, 99, 235, 0.25), transparent 30%),
+        linear-gradient(115deg, #111827 35%, #172D52 100%);
+}
+
+.contact-hero::before {
+    content: "";
+    position: absolute;
+    width: 550px;
+    height: 550px;
+    border: 1px solid rgba(249, 115, 22, 0.22);
+    border-radius: 50%;
+    right: -100px;
+    top: 40px;
+    box-shadow:
+        0 0 0 45px rgba(249, 115, 22, 0.025),
+        0 0 0 90px rgba(249, 115, 22, 0.02);
+    z-index: -1;
+}
+
+.contact-hero-pattern {
+    position: absolute;
+    inset: 0;
+    opacity: 0.16;
+    background-image:
+        linear-gradient(rgba(255,255,255,0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.08) 1px, transparent 1px);
+    background-size: 55px 55px;
+    mask-image: linear-gradient(to right, black, transparent);
+    z-index: -1;
+}
+
+.hero-content {
+    max-width: 720px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--contact-orange);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.live-dot {
+    width: 9px;
+    height: 9px;
+    background: #22C55E;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #22C55E;
+    animation: livePulse 1.5s infinite;
+}
+
+.contact-hero h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(65px, 9vw, 115px);
+    line-height: 0.98;
+    font-weight: 700;
+    letter-spacing: -2px;
+    margin: 0 0 28px;
+}
+
+.contact-hero h1 span {
+    color: var(--contact-orange);
+    text-shadow: 0 0 30px rgba(249, 115, 22, 0.2);
+}
+
+.contact-hero p {
+    max-width: 510px;
+    color: #CBD5E1;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.contact-main-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+    background: var(--contact-orange);
+    color: white;
+    padding: 17px 25px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    border-radius: 4px;
+    transition: 0.3s ease;
+}
+
+.contact-main-btn span {
+    font-size: 20px;
+}
+
+.contact-main-btn:hover {
+    background: white;
+    color: var(--contact-dark);
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(249, 115, 22, 0.25);
+}
+
+
+/* Floating sports decorations */
+
+.hero-decoration {
+    position: absolute;
+    font-size: 55px;
+    opacity: 0.65;
+    filter: drop-shadow(0 0 15px rgba(37, 99, 235, 0.6));
+    animation: floatingSport 5s ease-in-out infinite;
+    pointer-events: none;
+}
+
+.decor-one {
+    right: 22%;
+    top: 18%;
+    font-size: 75px;
+}
+
+.decor-two {
+    right: 9%;
+    top: 55%;
+    animation-delay: 1s;
+}
+
+.decor-three {
+    right: 35%;
+    bottom: 17%;
+    animation-delay: 2s;
+}
+
+.decor-four {
+    right: 12%;
+    top: 15%;
+    font-size: 40px;
+    animation-delay: 1.5s;
+}
+
+.hero-bottom-text {
+    position: absolute;
+    bottom: 30px;
+    left: 10%;
+    display: flex;
+    gap: 35px;
+    color: #94A3B8;
+    font-family: 'Oswald', sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+
+/* ==========================================
+   COMMON SECTION HEADING
+========================================== */
+
+.section-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 60px;
+}
+
+.section-heading > span {
+    color: var(--contact-orange);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(35px, 5vw, 55px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.section-heading h2 span {
+    color: var(--contact-orange);
+}
+
+.section-heading p {
+    color: var(--contact-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* ==========================================
+   CONNECT CARDS
+========================================== */
+
+.connect-section {
+    padding: 110px 9%;
+    background: #F5F7FA;
+    color: var(--contact-dark);
+}
+
+.connect-section .section-heading p {
+    color: #64748B;
+}
+
+.connect-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.connect-card {
+    min-height: 330px;
+    position: relative;
+    overflow: hidden;
+    padding: 38px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    border: 1px solid rgba(255,255,255,0.12);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    isolation: isolate;
+}
+
+.instagram-card {
+    background: linear-gradient(135deg, #172D52, #111827);
+}
+
+.campus-card {
+    background: linear-gradient(135deg, #1E3A5F, #111827);
+}
+
+.connect-card::before {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    border: 1px solid rgba(255,255,255,0.13);
+    border-radius: 50%;
+    right: -70px;
+    bottom: -100px;
+    box-shadow: 0 0 0 25px rgba(255,255,255,0.035),
+                0 0 0 50px rgba(255,255,255,0.025);
+    z-index: -1;
+}
+
+.connect-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 25px 45px rgba(17, 24, 39, 0.2);
+}
+
+.connect-icon {
+    width: 60px;
+    height: 60px;
+    display: grid;
+    place-items: center;
+    background: var(--contact-orange);
+    border-radius: 12px;
+    color: white;
+    font-size: 30px;
+    margin-bottom: 30px;
+    transition: transform 0.4s ease;
+}
+
+.connect-card:hover .connect-icon {
+    transform: rotate(-8deg) scale(1.1);
+}
+
+.instagram-icon {
+    font-size: 38px;
+}
+
+.card-number {
+    color: #F97316;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.connect-card h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 28px;
+    margin: 0 0 12px;
+}
+
+.connect-card p {
+    max-width: 380px;
+    color: #CBD5E1;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.card-link {
+    margin-top: auto;
+    padding-top: 25px;
+    color: white;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.card-link span {
+    color: var(--contact-orange);
+    font-size: 18px;
+    margin-left: 10px;
+}
+
+.card-watermark {
+    position: absolute;
+    right: 25px;
+    top: 35px;
+    color: rgba(255,255,255,0.06);
+    font-family: 'Oswald', sans-serif;
+    font-size: 100px;
+    font-weight: 700;
+    pointer-events: none;
+}
+
+
+/* ==========================================
+   INTERACTIVE SPORT SELECTOR
+========================================== */
+
+.sport-connect-section {
+    position: relative;
+    padding: 110px 8%;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 0% 100%, rgba(37,99,235,0.2), transparent 35%),
+        #111827;
+}
+
+.sport-connect-content {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+.sport-selector {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 45px auto;
+}
+
+.sport-option {
+    padding: 16px 24px;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(148,163,184,0.3);
+    border-radius: 5px;
+    color: white;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.sport-option:hover {
+    border-color: var(--contact-orange);
+    background: rgba(249,115,22,0.1);
+    transform: translateY(-4px);
+}
+
+.sport-option.selected {
+    background: var(--contact-orange);
+    color: white;
+    border-color: var(--contact-orange);
+    box-shadow: 0 0 25px rgba(249,115,22,0.3);
+}
+
+.sport-result {
+    max-width: 650px;
+    min-height: 190px;
+    margin: 0 auto 30px;
+    padding: 35px;
+    background: rgba(255,255,255,0.045);
+    border: 1px solid rgba(148,163,184,0.22);
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.sport-result.result-show {
+    animation: resultPop 0.45s ease both;
+}
+
+.result-icon {
+    font-size: 30px;
+    color: var(--contact-orange);
+}
+
+.sport-result h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 27px;
+    margin: 12px 0;
+}
+
+.sport-result p {
+    color: var(--contact-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.sport-join-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 17px 28px;
+    background: var(--contact-blue);
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    transition: 0.3s ease;
+}
+
+.sport-join-btn:hover {
+    background: var(--contact-orange);
+    transform: translateY(-4px);
+}
+
+
+/* ==========================================
+   FAQ ACCORDION
+========================================== */
+
+.contact-faq {
+    padding: 110px 8%;
+    background: #F5F7FA;
+    color: var(--contact-dark);
+}
+
+.contact-faq .section-heading p {
+    color: #64748B;
+}
+
+.faq-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.faq-item {
+    margin-bottom: 13px;
+    background: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 5px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.faq-item.open {
+    border-left: 4px solid var(--contact-orange);
+    box-shadow: 0 8px 25px rgba(17,24,39,0.07);
+}
+
+.faq-question {
+    width: 100%;
+    min-height: 75px;
+    padding: 20px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: transparent;
+    border: none;
+    color: #111827;
+    text-align: left;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.faq-question span {
+    color: var(--contact-orange);
+    font-size: 25px;
+    transition: transform 0.3s ease;
+}
+
+.faq-item.open .faq-question span {
+    transform: rotate(45deg);
+}
+
+.faq-answer {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.35s ease;
+}
+
+.faq-answer p {
+    overflow: hidden;
+    margin: 0;
+    padding: 0 25px;
+    color: #64748B;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.faq-item.open .faq-answer {
+    grid-template-rows: 1fr;
+}
+
+.faq-item.open .faq-answer p {
+    padding-bottom: 22px;
+}
+
+
+/* ==========================================
+   INSTAGRAM SPOTLIGHT
+========================================== */
+
+.instagram-spotlight {
+    min-height: 400px;
+    padding: 90px 10%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: linear-gradient(110deg, #172D52, #111827);
+}
+
+.insta-glow {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    right: 15%;
+    top: -100px;
+    border-radius: 50%;
+    background: rgba(249,115,22,0.1);
+    filter: blur(70px);
+}
+
+.insta-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+}
+
+.insta-content > span {
+    color: var(--contact-orange);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.insta-content h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(40px, 6vw, 65px);
+    margin: 15px 0;
+}
+
+.insta-content h2 span {
+    color: var(--contact-orange);
+}
+
+.insta-content p {
+    color: #CBD5E1;
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+.instagram-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 24px;
+    background: white;
+    color: var(--contact-dark);
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    transition: 0.3s ease;
+}
+
+.instagram-button span {
+    font-size: 23px;
+}
+
+.instagram-button:hover {
+    background: var(--contact-orange);
+    color: white;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(249,115,22,0.25);
+}
+
+.insta-decoration {
+    position: absolute;
+    right: 10%;
+    bottom: 35px;
+    color: rgba(255,255,255,0.055);
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(65px, 10vw, 120px);
+    font-weight: 700;
+    line-height: 0.9;
+    text-align: right;
+    pointer-events: none;
+}
+
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.contact-footer {
+    padding: 55px 8% 25px;
+    background: #0B1120;
+    border-top: 1px solid rgba(148,163,184,0.15);
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 25px;
+    align-items: center;
+}
+
+.contact-footer h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 25px;
+    margin: 0 0 8px;
+}
+
+.contact-footer p {
+    color: #94A3B8;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.footer-social a {
+    color: var(--contact-orange);
+    font-size: 12px;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.footer-social a:hover {
+    color: white;
+}
+
+.copyright {
+    grid-column: 1 / -1;
+    padding-top: 25px;
+    margin: 0;
+    border-top: 1px solid rgba(148,163,184,0.15);
+}
+
+
+/* ==========================================
+   SCROLL REVEAL
+========================================== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes floatingSport {
+    0%, 100% {
+        transform: translateY(0) rotate(-8deg);
+    }
+    50% {
+        transform: translateY(-22px) rotate(8deg);
+    }
+}
+
+@keyframes livePulse {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.45;
+        transform: scale(0.75);
+    }
+}
+
+@keyframes resultPop {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 1024px) {
+
+    .contact-page .nav-links {
+        gap: 14px;
+    }
+
+    .contact-page .nav-links a {
+        font-size: 11px;
+    }
+
+    .contact-page .navbar .logo img {
+        width: 65px;
+        height: 65px;
+        min-width: 65px;
+    }
+
+    .contact-page .navbar .logo span {
+        font-size: 17px;
+    }
+
+    .contact-hero {
+        padding-left: 7%;
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    .contact-page .navbar {
+        min-height: 85px;
+        padding: 8px 5%;
+    }
+
+    .contact-page .nav-container {
+        min-height: 65px;
+    }
+
+    .contact-page .navbar .logo img {
+        width: 58px;
+        height: 58px;
+        min-width: 58px;
+    }
+
+    .contact-page .navbar .logo span {
+        font-size: 16px;
+    }
+
+    .contact-page .menu-toggle {
+        display: block;
+    }
+
+    .contact-page .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px 5%;
+        background: #111827;
+        border-top: 1px solid rgba(255,255,255,0.1);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+        transition: 0.3s ease;
+    }
+
+    .contact-page .nav-links.active {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    .contact-page .nav-links a {
+        padding: 15px 10px;
+        font-size: 13px;
+        border-bottom: 1px solid rgba(255,255,255,0.07);
+    }
+
+    .contact-hero {
+        min-height: 620px;
+        padding: 90px 7%;
+    }
+
+    .contact-hero h1 {
+        font-size: clamp(55px, 12vw, 85px);
+    }
+
+    .hero-decoration {
+        opacity: 0.35;
+    }
+
+    .decor-one {
+        right: 8%;
+        top: 12%;
+        font-size: 50px;
+    }
+
+    .decor-two {
+        right: 8%;
+        top: 65%;
+    }
+
+    .decor-three {
+        right: 15%;
+        bottom: 10%;
+    }
+
+    .hero-bottom-text {
+        left: 7%;
+        gap: 15px;
+        font-size: 9px;
+    }
+
+    .connect-section,
+    .sport-connect-section,
+    .contact-faq {
+        padding: 80px 6%;
+    }
+
+    .connect-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .connect-card {
+        min-height: 300px;
+    }
+
+    .instagram-spotlight {
+        padding: 75px 7%;
+    }
+
+    .insta-decoration {
+        right: 5%;
+        opacity: 0.6;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .contact-hero {
+        min-height: 580px;
+        padding: 75px 6%;
+    }
+
+    .contact-hero h1 {
+        font-size: 57px;
+    }
+
+    .contact-hero p {
+        font-size: 14px;
+    }
+
+    .hero-eyebrow {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .hero-bottom-text {
+        gap: 10px;
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .section-heading {
+        margin-bottom: 40px;
+    }
+
+    .section-heading h2 {
+        font-size: 34px;
+    }
+
+    .connect-card {
+        min-height: 310px;
+        padding: 28px;
+    }
+
+    .connect-card h3 {
+        font-size: 24px;
+    }
+
+    .sport-selector {
+        gap: 10px;
+    }
+
+    .sport-option {
+        padding: 13px 15px;
+        font-size: 11px;
+    }
+
+    .sport-result {
+        padding: 25px 18px;
+    }
+
+    .faq-question {
+        padding: 18px;
+        font-size: 12px;
+    }
+
+    .faq-answer p {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .instagram-spotlight {
+        min-height: 400px;
+        padding: 65px 7%;
+    }
+
+    .insta-content h2 {
+        font-size: 42px;
+    }
+
+    .insta-content p {
+        font-size: 12px;
+    }
+
+    .instagram-button {
+        padding: 14px 16px;
+        font-size: 9px;
+    }
+
+    .insta-decoration {
+        font-size: 65px;
+        opacity: 0.35;
+    }
+
+    .contact-footer {
+        grid-template-columns: 1fr;
+        padding: 40px 7% 20px;
+    }
+
+    .copyright {
+        grid-column: 1;
+        line-height: 1.8;
+    }
+}
+
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .contact-page *,
+    .contact-page *::before,
+    .contact-page *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}

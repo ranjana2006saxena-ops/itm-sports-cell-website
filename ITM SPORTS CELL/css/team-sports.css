@@ -1,0 +1,627 @@
+
+/* =========================================
+   ITM SPORTS CELL - TEAM PAGE
+   CARBON BLUE + WHITE + ORANGE
+========================================= */
+
+:root {
+    --carbon: #111827;
+    --blue: #2563EB;
+    --orange: #F97316;
+    --white: #F5F7FA;
+    --steel: #94A3B8;
+}
+
+
+/* ========== HERO SECTION ========== */
+
+.team-hero {
+    min-height: 480px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 15% 40%, rgba(37,99,235,.23), transparent 30%),
+        radial-gradient(circle at 85% 70%, rgba(249,115,22,.15), transparent 28%),
+        linear-gradient(120deg, #111827, #17243A, #111827);
+
+    padding: 80px 8% 100px;
+}
+
+.team-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+}
+
+.team-eyebrow {
+    color: var(--orange);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.team-hero h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(48px, 7vw, 85px);
+    line-height: 1.1;
+    color: var(--white);
+    margin: 20px 0;
+    letter-spacing: 2px;
+}
+
+.team-hero h1 span {
+    color: var(--orange);
+}
+
+.team-hero-content p {
+    color: #CBD5E1;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+.team-hero-btn {
+    display: inline-block;
+    padding: 14px 25px;
+    background: var(--orange);
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: .3s ease;
+}
+
+.team-hero-btn:hover {
+    background: var(--blue);
+    transform: translateY(-4px);
+}
+
+
+/* HERO DECORATIONS */
+
+.team-hero-elements {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.team-ball {
+    position: absolute;
+    font-size: 45px;
+    opacity: .16;
+    animation: teamFloat 5s ease-in-out infinite;
+}
+
+.ball-one {
+    top: 20%;
+    left: 10%;
+}
+
+.ball-two {
+    bottom: 20%;
+    right: 12%;
+    animation-delay: 1s;
+}
+
+.ball-three {
+    top: 15%;
+    right: 25%;
+    animation-delay: 2s;
+}
+
+.team-circle {
+    position: absolute;
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 50%;
+}
+
+.circle-one {
+    width: 300px;
+    height: 300px;
+    left: -120px;
+    bottom: -160px;
+}
+
+.circle-two {
+    width: 400px;
+    height: 400px;
+    right: -180px;
+    top: -180px;
+}
+
+@keyframes teamFloat {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-18px) rotate(12deg); }
+}
+
+.team-hero-bottom {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 17px;
+    background: rgba(37,99,235,.2);
+    border-top: 1px solid rgba(255,255,255,.1);
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    font-size: 15px;
+    letter-spacing: 4px;
+}
+
+
+/* ========== COORDINATOR SECTION ========== */
+
+.coordinator-section {
+    padding: 100px 8%;
+    background: #F5F7FA;
+}
+
+.coordinator-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 55px;
+}
+
+.coordinator-heading > span {
+    color: var(--orange);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.coordinator-heading h2 {
+    color: var(--carbon);
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(38px, 5vw, 55px);
+    margin: 12px 0;
+}
+
+.coordinator-heading h2 span {
+    color: var(--blue);
+}
+
+.coordinator-heading p {
+    color: #64748B;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* COORDINATOR CARD */
+
+.coordinator-card {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    background: white;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 20px 55px rgba(17,24,39,.09);
+    overflow: hidden;
+    transition: .35s ease;
+}
+
+.coordinator-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 25px 65px rgba(17,24,39,.15);
+}
+
+
+/* IMAGE AREA */
+
+.coordinator-image-area {
+    position: relative;
+    padding: 35px;
+    background:
+        radial-gradient(circle at 20% 20%, rgba(37,99,235,.3), transparent 40%),
+        linear-gradient(145deg, #111827, #1E3A5F);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 400px;
+}
+
+.coordinator-image-frame {
+    width: 100%;
+    max-width: 320px;
+    height: 350px;
+    overflow: hidden;
+    position: relative;
+    border: 4px solid white;
+    box-shadow: 0 15px 40px rgba(0,0,0,.3);
+}
+
+.coordinator-image-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: .5s ease;
+}
+
+.coordinator-card:hover .coordinator-image-frame img {
+    transform: scale(1.05);
+}
+
+.image-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(transparent, rgba(17,24,39,.9));
+}
+
+.image-overlay span {
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.coordinator-number {
+    position: absolute;
+    top: 18px;
+    left: 20px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: rgba(255,255,255,.16);
+}
+
+
+/* INFORMATION */
+
+.coordinator-info {
+    padding: 65px 55px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.coordinator-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.label-dot {
+    width: 9px;
+    height: 9px;
+    background: var(--orange);
+    border-radius: 50%;
+}
+
+.coordinator-info h3 {
+    color: var(--carbon);
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(32px, 4vw, 46px);
+    margin: 22px 0 5px;
+    line-height: 1.2;
+}
+
+.coordinator-info h4 {
+    color: var(--orange);
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.coordinator-line {
+    width: 65px;
+    height: 4px;
+    background: var(--blue);
+    margin: 25px 0;
+}
+
+.coordinator-info p {
+    color: #64748B;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.coordinator-tag {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+    padding: 13px;
+    background: #F1F5F9;
+    border-left: 4px solid var(--orange);
+    color: var(--carbon);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+
+/* ========== CLOSING SECTION ========== */
+
+.team-closing {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    padding: 75px 8%;
+    background:
+        radial-gradient(circle at 80% 20%, rgba(37,99,235,.22), transparent 30%),
+        #111827;
+}
+
+.closing-decoration {
+    color: var(--orange);
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.team-closing p {
+    color: var(--steel);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.team-closing h2 {
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(28px, 4vw, 48px);
+    margin: 18px 0 30px;
+}
+
+.team-closing h2 span {
+    color: var(--orange);
+}
+
+.team-closing a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    border: 1px solid var(--orange);
+    padding: 14px 25px;
+    transition: .3s ease;
+}
+
+.team-closing a:hover {
+    background: var(--orange);
+}
+
+
+/* ========== FOOTER ========== */
+
+.team-sports-page footer,
+.footer {
+    background: #0B1120;
+    color: #CBD5E1;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* ========== RESPONSIVE ========== */
+
+@media (max-width: 900px) {
+
+    .coordinator-card {
+        grid-template-columns: 1fr;
+        max-width: 600px;
+    }
+
+    .coordinator-image-area {
+        min-height: 420px;
+    }
+
+    .coordinator-info {
+        padding: 40px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .team-hero {
+        min-height: 430px;
+        padding: 65px 6% 95px;
+    }
+
+    .team-eyebrow {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .team-hero-content p {
+        font-size: 14px;
+    }
+
+    .team-hero-bottom {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .coordinator-section {
+        padding: 65px 6%;
+    }
+
+    .coordinator-image-area {
+        min-height: 350px;
+        padding: 25px;
+    }
+
+    .coordinator-image-frame {
+        height: 300px;
+    }
+
+    .coordinator-info {
+        padding: 32px 25px;
+    }
+
+    .coordinator-tag {
+        font-size: 9px;
+    }
+
+    .team-closing {
+        padding: 60px 6%;
+    }
+}
+
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .team-ball {
+        animation: none;
+    }
+
+    .coordinator-card,
+    .coordinator-image-frame img,
+    .team-hero-btn,
+    .team-closing a {
+        transition: none;
+    }
+}
+/* =================================
+   TEAM PAGE - STABLE NAVBAR
+================================= */
+
+.team-page .navbar {
+    width: 100%;
+    min-height: 125px;
+    position: relative;
+    top: auto;
+    left: auto;
+    z-index: 1000;
+    background: #111827;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.team-page .nav-container {
+    width: 90%;
+    max-width: 1400px;
+    min-height: 125px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.team-page .navbar .logo img {
+    width: 110px;
+    height: 110px;
+    min-width: 110px;
+    object-fit: contain;
+}
+
+.team-page .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.team-page .nav-links a {
+    color: #F5F7FA;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s ease;
+}
+
+.team-page .nav-links a:hover,
+.team-page .nav-links a.active {
+    color: #F97316;
+}
+
+@media (max-width: 768px) {
+    .team-page .navbar,
+    .team-page .nav-container {
+        min-height: 85px;
+    }
+
+    .team-page .navbar .logo img {
+        width: 70px;
+        height: 70px;
+        min-width: 70px;
+    }
+}
+
+/* TEAM PAGE NAVBAR ALIGNMENT FIX */
+
+.team-page .navbar {
+    position: relative !important;
+    width: 100%;
+    min-height: 125px;
+    background: #111827;
+    z-index: 1000;
+}
+
+.team-page .nav-container {
+    width: 90%;
+    max-width: 1400px;
+    min-height: 125px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.team-page .navbar .logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-shrink: 0;
+}
+
+.team-page .navbar .logo img {
+    width: 110px;
+    height: 110px;
+    min-width: 110px;
+    object-fit: contain;
+}
+
+.team-page .navbar .logo span {
+    white-space: nowrap;
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.team-page .nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 28px;
+    margin-left: auto;
+}
+
+@media (max-width: 768px) {
+    .team-page .navbar,
+    .team-page .nav-container {
+        min-height: 85px;
+    }
+
+    .team-page .nav-container {
+        gap: 10px;
+    }
+
+    .team-page .navbar .logo img {
+        width: 70px;
+        height: 70px;
+        min-width: 70px;
+    }
+
+    .team-page .nav-links {
+        margin-left: 0;
+    }
+}
