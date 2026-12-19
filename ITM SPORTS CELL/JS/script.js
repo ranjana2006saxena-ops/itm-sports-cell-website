@@ -3,7 +3,7 @@
    ITM SPORTS CELL
    COMMON JAVASCRIPT FILE
 ========================================= */
-alert("SPORTS CELL JAVASCRIPT LOADED");
+
 document.addEventListener("DOMContentLoaded", function () {
 
     /* =========================================
