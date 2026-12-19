@@ -214,13 +214,17 @@ document.addEventListener("DOMContentLoaded", function () {
  /* =========================================
    6. START CINEMATIC INTRO
 ========================================= */
+/* =========================================
+   6. AUTOMATIC INTRO EXIT
+========================================= */
 
 if (intro && introLogo && navbarLogo) {
 
     document.body.style.overflow = "hidden";
 
-}
+    setTimeout(finishIntro, 5000);
 
+}
     /* =========================================
        7. SCROLL REVEAL ANIMATION
     ========================================= */
