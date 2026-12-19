@@ -211,19 +211,15 @@ document.addEventListener("DOMContentLoaded", function () {
        6. AUTOMATIC INTRO EXIT
     ========================================= */
 
-    if (intro && introLogo && navbarLogo) {
+ /* =========================================
+   6. START CINEMATIC INTRO
+========================================= */
 
-        // Keep the page from scrolling during the intro
+if (intro && introLogo && navbarLogo) {
 
-        document.body.style.overflow = "hidden";
+    document.body.style.overflow = "hidden";
 
-
-        // Automatically finish the intro after 5 seconds
-
-        setTimeout(finishIntro, 5000);
-
-    }
-
+}
 
     /* =========================================
        7. SCROLL REVEAL ANIMATION
